@@ -1,0 +1,8 @@
+{
+  "name": "CarSyncer",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue",
+  "id": "6256c39e"
+}
